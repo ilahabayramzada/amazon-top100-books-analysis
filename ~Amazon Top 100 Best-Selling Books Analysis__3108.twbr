@@ -1,0 +1,2897 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.DashboardRoundedCorners.true...DashboardRoundedCorners />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='books+ (Multiple Connections)' inline='true' name='federated.0pr14kq16svytt1fasmyc1adxt5p' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='books' name='excel-direct.026033x140ufde10nknon1gs4wpa'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Ilahe/Desktop/Data/ABB &amp; UNEC/Capstone Project/books.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+          <named-connection caption='genres' name='excel-direct.1p58ek90kf8i80147uixt0xb9b7p'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Ilahe/Desktop/Data/ABB &amp; UNEC/Capstone Project/genres.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+          <named-connection caption='reviews' name='excel-direct.01iw92g15m4h6f1cuhwly0b3sp8u'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Ilahe/Desktop/Data/ABB &amp; UNEC/Capstone Project/reviews.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='excel-direct.026033x140ufde10nknon1gs4wpa' name='books' table='[books$]' type='table'>
+            <columns gridOrigin='A1:H101:no:A1:H101:0' header='yes' outcome='6'>
+              <column datatype='integer' name='book_id' ordinal='0' />
+              <column datatype='string' name='book_title' ordinal='1' />
+              <column datatype='string' name='author' ordinal='2' />
+              <column datatype='integer' name='publish_year' ordinal='3' />
+              <column datatype='real' name='price' ordinal='4' />
+              <column datatype='real' name='avg_rating' ordinal='5' />
+              <column datatype='integer' name='genre_id' ordinal='6' />
+              <column datatype='string' name='url' ordinal='7' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.1p58ek90kf8i80147uixt0xb9b7p' name='genres' table='[genres$]' type='table'>
+            <columns gridOrigin='A1:B33:no:A1:B33:0' header='yes' outcome='6'>
+              <column datatype='integer' name='genre_id' ordinal='0' />
+              <column datatype='string' name='genre_name' ordinal='1' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.01iw92g15m4h6f1cuhwly0b3sp8u' name='reviews' table='[reviews$]' type='table'>
+            <columns gridOrigin='A1:K891:no:A1:K891:0' header='yes' outcome='6'>
+              <column datatype='integer' name='review_id' ordinal='0' />
+              <column datatype='integer' name='book_id' ordinal='1' />
+              <column datatype='string' name='reviewer' ordinal='2' />
+              <column datatype='string' name='review_title' ordinal='3' />
+              <column datatype='integer' name='reviewer_rating' ordinal='4' />
+              <column datatype='string' name='review_text' ordinal='5' />
+              <column datatype='integer' name='is_verified' ordinal='6' />
+              <column datatype='date' name='review_date' ordinal='7' />
+              <column datatype='real' name='F9' ordinal='8' />
+              <column datatype='real' name='F10' ordinal='9' />
+              <column datatype='integer' name='F11' ordinal='10' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[F10]' value='[reviews].[F10]' />
+          <map key='[F11]' value='[reviews].[F11]' />
+          <map key='[F9]' value='[reviews].[F9]' />
+          <map key='[author]' value='[books].[author]' />
+          <map key='[avg_rating]' value='[books].[avg_rating]' />
+          <map key='[book_id (reviews)]' value='[reviews].[book_id]' />
+          <map key='[book_id]' value='[books].[book_id]' />
+          <map key='[book_title]' value='[books].[book_title]' />
+          <map key='[genre_id (genres)]' value='[genres].[genre_id]' />
+          <map key='[genre_id]' value='[books].[genre_id]' />
+          <map key='[genre_name]' value='[genres].[genre_name]' />
+          <map key='[is_verified]' value='[reviews].[is_verified]' />
+          <map key='[price]' value='[books].[price]' />
+          <map key='[publish_year]' value='[books].[publish_year]' />
+          <map key='[review_date]' value='[reviews].[review_date]' />
+          <map key='[review_id]' value='[reviews].[review_id]' />
+          <map key='[review_text]' value='[reviews].[review_text]' />
+          <map key='[review_title]' value='[reviews].[review_title]' />
+          <map key='[reviewer]' value='[reviews].[reviewer]' />
+          <map key='[reviewer_rating]' value='[reviews].[reviewer_rating]' />
+          <map key='[url]' value='[books].[url]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[books]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:H101:no:A1:H101:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[genres]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:B33:no:A1:B33:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>3</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:K891:no:A1:K891:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>book_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[book_id]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>book_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>book_title</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[book_title]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>book_title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>author</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[author]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>author</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>publish_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[publish_year]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>publish_year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>price</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[price]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>price</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_rating</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_rating]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>avg_rating</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>genre_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[genre_id]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>genre_id</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>url</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[url]</local-name>
+            <parent-name>[books]</parent-name>
+            <remote-alias>url</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>genre_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[genre_id (genres)]</local-name>
+            <parent-name>[genres]</parent-name>
+            <remote-alias>genre_id</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>genre_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[genre_name]</local-name>
+            <parent-name>[genres]</parent-name>
+            <remote-alias>genre_name</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[review_id]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>review_id</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>book_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[book_id (reviews)]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>book_id</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reviewer</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[reviewer]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>reviewer</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_title</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[review_title]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>review_title</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>reviewer_rating</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[reviewer_rating]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>reviewer_rating</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_text</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[review_text]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>review_text</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LAZ_RAZ_S2_ZLATN' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_verified</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[is_verified]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>is_verified</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>review_date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[review_date]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>review_date</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F9</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[F9]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>F9</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F10</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[F10]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>F10</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F11</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F11]</local-name>
+            <parent-name>[reviews]</parent-name>
+            <remote-alias>F11</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Season' datatype='string' name='[Calculation_0447243476037632]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF DATEPART(&apos;month&apos;,[review_date]) IN (6,7,8) THEN &quot;Summer&quot;&#13;&#10;ELSEIF DATEPART(&apos;month&apos;,[review_date]) IN (12,1,2) THEN &quot;Winter&quot;&#13;&#10;ELSE &quot;Other&quot;&#13;&#10;END' />
+      </column>
+      <column caption='PriceRange' datatype='string' name='[Calculation_0556369670369280]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [price] &lt;= 5 THEN &quot;0-5&quot;&#13;&#10;ELSEIF [price] &lt;= 10 THEN &quot;5-10&quot;&#13;&#10;ELSEIF [price] &lt;= 20 THEN &quot;10-20&quot;&#13;&#10;ELSE &quot;20+&quot;&#13;&#10;END' />
+      </column>
+      <column caption='books' datatype='table' name='[__tableau_internal_object_id__].[books_CF964BA4582247ECAFAB6F380F05495E]' role='measure' type='quantitative' />
+      <column caption='genres' datatype='table' name='[__tableau_internal_object_id__].[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]' role='measure' type='quantitative' />
+      <column caption='reviews' datatype='table' name='[__tableau_internal_object_id__].[reviews_13E76803F29F41908EFCBE56D6CABB89]' role='measure' type='quantitative' />
+      <column datatype='string' name='[author]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+      <column datatype='string' name='[book_title]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;The Ballad of Songbirds and Snakes (A Hunger Games Novel) (The Hunger Games)&quot;' value='The Ballad of Songbirds and Snakes' />
+        </aliases>
+      </column>
+      <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+      <column datatype='integer' name='[review_id]' role='measure' type='quantitative' />
+      <column aggregation='Sum' datatype='integer' name='[reviewer_rating]' role='dimension' type='ordinal' />
+      <column-instance column='[review_id]' derivation='Count' name='[cnt:review_id:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_0447243476037632]' derivation='None' name='[none:Calculation_0447243476037632:nk]' pivot='key' type='nominal' />
+      <column-instance column='[author]' derivation='None' name='[none:author:nk]' pivot='key' type='nominal' />
+      <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+      <column-instance column='[reviewer_rating]' derivation='None' name='[none:reviewer_rating:ok]' pivot='key' type='ordinal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1q6xd68102gtqw13pm02m1ks1we2.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/27/2026 08:09:09 AM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='books_CF964BA4582247ECAFAB6F380F05495E' table='[Extract].[books_CF964BA4582247ECAFAB6F380F05495E]' type='table' />
+            <relation name='genres_7CFF26FE622C4A2DA51D63E0E3754C2F' table='[Extract].[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]' type='table' />
+            <relation name='reviews_13E76803F29F41908EFCBE56D6CABB89' table='[Extract].[reviews_13E76803F29F41908EFCBE56D6CABB89]' type='table' />
+          </relation>
+          <cols>
+            <map key='[F10]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[F10]' />
+            <map key='[F11]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[F11]' />
+            <map key='[F9]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[F9]' />
+            <map key='[author]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[author]' />
+            <map key='[avg_rating]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[avg_rating]' />
+            <map key='[book_id (reviews)]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[book_id]' />
+            <map key='[book_id]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[book_id]' />
+            <map key='[book_title]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[book_title]' />
+            <map key='[genre_id (genres)]' value='[genres_7CFF26FE622C4A2DA51D63E0E3754C2F].[genre_id]' />
+            <map key='[genre_id]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[genre_id]' />
+            <map key='[genre_name]' value='[genres_7CFF26FE622C4A2DA51D63E0E3754C2F].[genre_name]' />
+            <map key='[is_verified]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[is_verified]' />
+            <map key='[price]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[price]' />
+            <map key='[publish_year]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[publish_year]' />
+            <map key='[review_date]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[review_date]' />
+            <map key='[review_id]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[review_id]' />
+            <map key='[review_text]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[review_text]' />
+            <map key='[review_title]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[review_title]' />
+            <map key='[reviewer]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[reviewer]' />
+            <map key='[reviewer_rating]' value='[reviews_13E76803F29F41908EFCBE56D6CABB89].[reviewer_rating]' />
+            <map key='[url]' value='[books_CF964BA4582247ECAFAB6F380F05495E].[url]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>book_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[book_id]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>book_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>books</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>100</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>book_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[book_title]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>book_title</remote-alias>
+              <ordinal>1</ordinal>
+              <family>books</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>99</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>author</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[author]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>author</remote-alias>
+              <ordinal>2</ordinal>
+              <family>books</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>85</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>publish_year</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[publish_year]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>publish_year</remote-alias>
+              <ordinal>3</ordinal>
+              <family>books</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>price</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[price]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>price</remote-alias>
+              <ordinal>4</ordinal>
+              <family>books</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>95</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_rating</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_rating]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>avg_rating</remote-alias>
+              <ordinal>5</ordinal>
+              <family>books</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>11</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>genre_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[genre_id]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>genre_id</remote-alias>
+              <ordinal>6</ordinal>
+              <family>books</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>32</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>url</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[url]</local-name>
+              <parent-name>[books_CF964BA4582247ECAFAB6F380F05495E]</parent-name>
+              <remote-alias>url</remote-alias>
+              <ordinal>7</ordinal>
+              <family>books</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>100</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[books_CF964BA4582247ECAFAB6F380F05495E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>genre_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[genre_id (genres)]</local-name>
+              <parent-name>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</parent-name>
+              <remote-alias>genre_id</remote-alias>
+              <ordinal>8</ordinal>
+              <family>genres</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>32</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>genre_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[genre_name]</local-name>
+              <parent-name>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</parent-name>
+              <remote-alias>genre_name</remote-alias>
+              <ordinal>9</ordinal>
+              <family>genres</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[review_id]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>review_id</remote-alias>
+              <ordinal>10</ordinal>
+              <family>reviews</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>890</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>book_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[book_id (reviews)]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>book_id</remote-alias>
+              <ordinal>11</ordinal>
+              <family>reviews</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>87</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>reviewer</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[reviewer]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>reviewer</remote-alias>
+              <ordinal>12</ordinal>
+              <family>reviews</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>780</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[review_title]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>review_title</remote-alias>
+              <ordinal>13</ordinal>
+              <family>reviews</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>788</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>reviewer_rating</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[reviewer_rating]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>reviewer_rating</remote-alias>
+              <ordinal>14</ordinal>
+              <family>reviews</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_text</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[review_text]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>review_text</remote-alias>
+              <ordinal>15</ordinal>
+              <family>reviews</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>860</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_verified</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[is_verified]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>is_verified</remote-alias>
+              <ordinal>16</ordinal>
+              <family>reviews</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>review_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[review_date]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>review_date</remote-alias>
+              <ordinal>17</ordinal>
+              <family>reviews</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>231</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F9</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[F9]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>F9</remote-alias>
+              <ordinal>18</ordinal>
+              <family>reviews</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F10</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[F10]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>F10</remote-alias>
+              <ordinal>19</ordinal>
+              <family>reviews</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F11</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[F11]</local-name>
+              <parent-name>[reviews_13E76803F29F41908EFCBE56D6CABB89]</parent-name>
+              <remote-alias>F11</remote-alias>
+              <ordinal>20</ordinal>
+              <family>reviews</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[reviews_13E76803F29F41908EFCBE56D6CABB89]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:genre_name:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Fantasy&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Adventure&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Picture Books&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Christmas&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Spiritual Warfare&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Health&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Fantasy Romance&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Cookbooks&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Spirituality&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Nonfiction&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Autobiography&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Romance&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Literary&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Dark&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Thriller&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Historical Fiction&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;History&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Memoir&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Personal Finance&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Fiction&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Educational Material&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;young adult novel&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Biography&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Self Help&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Humor&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Finance&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Childrens Literature&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Self-improvement&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:author:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Alice Walstead&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Don Miguel Ruiz&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Keila Shaheen&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Robert Greene&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot; Penguin Young Readers Licenses (&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Britney Spears&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Hanya Yanagihara&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Noa Tishby&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Taylor Jenkins Reid&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Adam M. Grant&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;David Brooks&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Jeff Kinney&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Rashid Khalidi&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Workman Publishing&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Anna Dewdney&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Emily Giffin&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Margaret Wise Brown&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Sandra Boynton&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Americas Test Kitchen Kids&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Leigh Olsen&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Robert Kiyosaki&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;duopress labs, Julissa Mora&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Adam Wallace&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;David Grann&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Jennifer Liberts&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Rebecca Yarros&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Bill Martin Jr., John Archambault&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Gary Paulsen&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Morgan Housel&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Snoop Dogg&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot; Scholastic&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Christopher Paolini&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;J.K. Rowling&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Not available&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Unknown&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Bessel van der Kolk&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Freida McFadden&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Michael Connelly&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Sheri Wall&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Alice Hemming&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;David Jeremiah&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;John Grisham&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Rick Riordan&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Anthony Doerr&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Emily Winfield Martin&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Matthew McConaughey&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Sarah J. Maas&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Barbara Kingsolver&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Eric Carle&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Matthew Perry&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;School Zone Publishing&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Bill Martin Jr.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Gabrielle Lyon&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Mo Willems&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Sherri Duskey Rinker&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Bonnie Garmus&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;H.D. Carlton&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Nicole LePera&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Suzanne Collins&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Ann Patchett&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Editors of Publications International&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Lucille Colandro&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Rose Rossner&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Alice Schertle&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Deborah Schecter&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Jordan Moore&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Rick Rubin&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot; Wendy Loggia&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Colleen Hoover&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;James Clear&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Peter Attia&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Walter Isaacson&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Barbra Streisand&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Eric Hill&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Melissa Sweet&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Shelby Van Pelt&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Ann Whitford Paul&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Elie Wiesel&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Lucy Score&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Salina Yoon&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Abraham Verghese&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Craig Smith&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Janet Evanovich&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Peter Pauper Press&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Wendi Silvano&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:reviewer_rating:ok]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>5</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>4</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>3</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>2</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:review_id:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_0447243476037632:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Winter&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Other&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Summer&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Azerbaijan&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='books' id='books_CF964BA4582247ECAFAB6F380F05495E'>
+            <properties context=''>
+              <relation connection='excel-direct.026033x140ufde10nknon1gs4wpa' name='books' table='[books$]' type='table'>
+                <columns gridOrigin='A1:H101:no:A1:H101:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='book_id' ordinal='0' />
+                  <column datatype='string' name='book_title' ordinal='1' />
+                  <column datatype='string' name='author' ordinal='2' />
+                  <column datatype='integer' name='publish_year' ordinal='3' />
+                  <column datatype='real' name='price' ordinal='4' />
+                  <column datatype='real' name='avg_rating' ordinal='5' />
+                  <column datatype='integer' name='genre_id' ordinal='6' />
+                  <column datatype='string' name='url' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='books_CF964BA4582247ECAFAB6F380F05495E' table='[Extract].[books_CF964BA4582247ECAFAB6F380F05495E]' type='table' />
+            </properties>
+          </object>
+          <object caption='genres' id='genres_7CFF26FE622C4A2DA51D63E0E3754C2F'>
+            <properties context=''>
+              <relation connection='excel-direct.1p58ek90kf8i80147uixt0xb9b7p' name='genres' table='[genres$]' type='table'>
+                <columns gridOrigin='A1:B33:no:A1:B33:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='genre_id' ordinal='0' />
+                  <column datatype='string' name='genre_name' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='genres_7CFF26FE622C4A2DA51D63E0E3754C2F' table='[Extract].[genres_7CFF26FE622C4A2DA51D63E0E3754C2F]' type='table' />
+            </properties>
+          </object>
+          <object caption='reviews' id='reviews_13E76803F29F41908EFCBE56D6CABB89'>
+            <properties context=''>
+              <relation connection='excel-direct.01iw92g15m4h6f1cuhwly0b3sp8u' name='reviews' table='[reviews$]' type='table'>
+                <columns gridOrigin='A1:K891:no:A1:K891:0' header='yes' outcome='6'>
+                  <column datatype='integer' name='review_id' ordinal='0' />
+                  <column datatype='integer' name='book_id' ordinal='1' />
+                  <column datatype='string' name='reviewer' ordinal='2' />
+                  <column datatype='string' name='review_title' ordinal='3' />
+                  <column datatype='integer' name='reviewer_rating' ordinal='4' />
+                  <column datatype='string' name='review_text' ordinal='5' />
+                  <column datatype='integer' name='is_verified' ordinal='6' />
+                  <column datatype='date' name='review_date' ordinal='7' />
+                  <column datatype='real' name='F9' ordinal='8' />
+                  <column datatype='real' name='F10' ordinal='9' />
+                  <column datatype='integer' name='F11' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='reviews_13E76803F29F41908EFCBE56D6CABB89' table='[Extract].[reviews_13E76803F29F41908EFCBE56D6CABB89]' type='table' />
+            </properties>
+          </object>
+        </objects>
+        <relationships>
+          <relationship>
+            <expression op='='>
+              <expression op='[genre_id]' />
+              <expression op='[genre_id (genres)]' />
+            </expression>
+            <first-end-point object-id='books_CF964BA4582247ECAFAB6F380F05495E' />
+            <second-end-point object-id='genres_7CFF26FE622C4A2DA51D63E0E3754C2F' />
+          </relationship>
+          <relationship>
+            <expression op='='>
+              <expression op='[book_id]' />
+              <expression op='[book_id (reviews)]' />
+            </expression>
+            <first-end-point object-id='books_CF964BA4582247ECAFAB6F380F05495E' />
+            <second-end-point object-id='reviews_13E76803F29F41908EFCBE56D6CABB89' />
+          </relationship>
+        </relationships>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Avg_rating'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Average genre ratings&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[author]' role='dimension' type='nominal' />
+            <column-instance column='[avg_rating]' derivation='Avg' name='[avg:avg_rating:qk]' pivot='key' type='quantitative' />
+            <column datatype='real' name='[avg_rating]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='Count' name='[cnt:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+            <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:book_id:qk]' included-values='in-range'>
+            <min>2</min>
+          </filter>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNT([author])' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Adventure&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Childrens Literature&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Christmas&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Cookbooks&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Dark&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Educational Material&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Fantasy&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Fiction&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Health&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Historical Fiction&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Literary&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Memoir&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Nonfiction&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Picture Books&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Self Help&quot;' />
+                  <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Thriller&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' direction='DESC' using='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' />
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:book_id:qk]</column>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' value='43' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' value='40' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' palette='blue_teal_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' />
+              <lod column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]</cols>
+      </table>
+      <simple-id uuid='{AE194EF6-7EB7-4601-8F88-E2B267537124}' />
+    </worksheet>
+    <worksheet name='Janr vs. Orta Qiymət vs. Reytinq (Top 8)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column-instance column='[avg_rating]' derivation='Avg' name='[avg:avg_rating:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[price]' derivation='Avg' name='[avg:price:qk]' pivot='key' type='quantitative' />
+            <column datatype='real' name='[avg_rating]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+            <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+            <column datatype='real' name='[price]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]'>
+            <groupfilter count='8' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNTD([book_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:genre_name:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' scope='rows' value='avg rating' />
+            <format attr='title' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:price:qk]' scope='cols' value='avg price' />
+            <encoding attr='space' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' field-type='quantitative' max='5.2315071127736079' min='2.0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='size' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' field-type='quantitative' max-size='1' min-size='0' type='quantsize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' />
+              <size column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2.128727912902832' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:price:qk]</cols>
+      </table>
+      <simple-id uuid='{DA114B0A-D628-436F-ADAF-62CF2ECC99E5}' />
+    </worksheet>
+    <worksheet name='Kitab sayları'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Kitab sayları</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+            <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' direction='DESC' using='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</cols>
+      </table>
+      <simple-id uuid='{846E4B6C-7C40-45CF-8022-8907DCF3C11E}' />
+    </worksheet>
+    <worksheet name='Prices according genres'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+            <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+            <column datatype='real' name='[price]' role='measure' type='quantitative' />
+            <column-instance column='[price]' derivation='Sum' name='[sum:price:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' direction='DESC' using='[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</cols>
+      </table>
+      <simple-id uuid='{A54B804A-AB51-4DD3-870C-A27EE9FE5F5C}' />
+    </worksheet>
+    <worksheet name='Publish Years'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+            <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[publish_year]' derivation='None' name='[none:publish_year:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Adventure&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Autobiography&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Biography&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Childrens Literature&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Christmas&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Cookbooks&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Dark&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Educational Material&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Fantasy&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Fantasy Romance&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Fiction&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Finance&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Health&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Historical Fiction&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;History&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Humor&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Literary&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Memoir&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Nonfiction&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Personal Finance&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Picture Books&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Romance&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Self Help&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Self-improvement&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Spiritual Warfare&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Spirituality&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;Thriller&quot;' />
+              <groupfilter function='member' level='[none:genre_name:nk]' member='&quot;young adult novel&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' scope='cols' value='publish years' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]</cols>
+      </table>
+      <simple-id uuid='{630F531A-9272-4F03-B174-6309555D4441}' />
+    </worksheet>
+    <worksheet name='Qiymət aralıqları üzrə bölgü'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column caption='PriceRange' datatype='string' name='[Calculation_0556369670369280]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [price] &lt;= 5 THEN &quot;0-5&quot;&#13;&#10;ELSEIF [price] &lt;= 10 THEN &quot;5-10&quot;&#13;&#10;ELSEIF [price] &lt;= 20 THEN &quot;10-20&quot;&#13;&#10;ELSE &quot;20+&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0556369670369280]' derivation='None' name='[none:Calculation_0556369670369280:nk]' pivot='key' type='nominal' />
+            <column-instance column='[publish_year]' derivation='None' name='[none:publish_year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[pcto:ctd:book_id:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column datatype='real' name='[price]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' included-values='in-range'>
+            <min>1947</min>
+            <max>2024</max>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='legend'>
+            <format attr='col-width' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0556369670369280:nk]' value='120' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0556369670369280:nk]' />
+              <wedge-size column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[pcto:ctd:book_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='has-stroke' value='true' />
+                <format attr='stroke-color' value='#ffffff' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{6A3BAE46-E03B-460B-9962-BA82ED60D56F}' />
+    </worksheet>
+    <worksheet name='Review Months'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column caption='Season' datatype='string' name='[Calculation_0447243476037632]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF DATEPART(&apos;month&apos;,[review_date]) IN (6,7,8) THEN &quot;Summer&quot;&#13;&#10;ELSEIF DATEPART(&apos;month&apos;,[review_date]) IN (12,1,2) THEN &quot;Winter&quot;&#13;&#10;ELSE &quot;Other&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[review_id]' derivation='Count' name='[cnt:review_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[review_date]' derivation='Month' name='[mn:review_date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Calculation_0447243476037632]' derivation='None' name='[none:Calculation_0447243476037632:nk]' pivot='key' type='nominal' />
+            <column datatype='date' name='[review_date]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[review_id]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[mn:review_date:ok]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[mn:review_date:ok]' />
+              <groupfilter function='member' level='[mn:review_date:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[mn:review_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:review_id:qk]' scope='rows' value='review counts' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:review_id:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0447243476037632:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:review_id:qk] + [federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk])</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[mn:review_date:ok]</cols>
+      </table>
+      <simple-id uuid='{6C42DDA5-1CA0-4C20-BE94-D56CA34F2848}' />
+    </worksheet>
+    <worksheet name='Reytinq Paylanması (rəylər)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column caption='MIN(1)' datatype='integer' name='[Calculation_0556369672355842]' role='measure' type='quantitative' user:unnamed='Reytinq Paylanması (rəylər)'>
+              <calculation class='tableau' formula='MIN(1)' />
+            </column>
+            <column caption='MIN(1)' datatype='integer' name='[Calculation_0556369672450054]' role='measure' type='quantitative' user:unnamed='Reytinq Paylanması (rəylər)'>
+              <calculation class='tableau' formula='MIN(1)' />
+            </column>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[publish_year]' derivation='None' name='[none:publish_year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[reviewer_rating]' derivation='None' name='[none:reviewer_rating:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+            <column aggregation='Sum' datatype='integer' name='[reviewer_rating]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_0556369672355842]' derivation='User' name='[usr:Calculation_0556369672355842:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0556369672450054]' derivation='User' name='[usr:Calculation_0556369672450054:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' included-values='in-range'>
+            <min>1947</min>
+            <max>2024</max>
+          </filter>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:reviewer_rating:ok]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:reviewer_rating:ok]' />
+              <groupfilter function='member' level='[none:reviewer_rating:ok]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:reviewer_rating:ok]</column>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672450054:qk]' field-type='quantitative' fold='true' max='2' min='0' range-type='fixed' scope='rows' type='space' />
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672355842:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672450054:qk]' scope='rows' value='false' />
+            <encoding attr='space' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672355842:qk]' field-type='quantitative' max='2' min='0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672355842:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <wedge-size column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:reviewer_rating:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672450054:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.087458610534668' />
+                <format attr='mark-color' value='#ffffff' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672355842:qk] + [federated.0pr14kq16svytt1fasmyc1adxt5p].[usr:Calculation_0556369672450054:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{B4152DE2-26C1-42EA-BD8B-3B8CACC864EF}' />
+    </worksheet>
+    <worksheet name='Top 5 müəllif'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[author]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='CountD' name='[ctd:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[author]' derivation='None' name='[none:author:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]'>
+            <groupfilter count='5' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNTD([book_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:author:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <computed-sort column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]' direction='DESC' using='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' />
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' scope='cols' value='book count' />
+            <format attr='height' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' value='38' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]' value='30' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]</rows>
+        <cols>[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]</cols>
+      </table>
+      <simple-id uuid='{3F683F99-9993-4150-BC5F-E577FCB178CA}' />
+    </worksheet>
+    <worksheet name='Ümumi müəllif sayı'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='14'>Ümumi müəllif sayı</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[author]' role='dimension' type='nominal' />
+            <column-instance column='[author]' derivation='CountD' name='[ctd:author:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='total' value='#ffb727' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#c7285a' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#f9e9e0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#c7285a' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:author:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:author:qk]</run>
+                <run>&gt; &#10;müəllif&#10; </run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A507DD68-9DDF-4F8F-A1F9-AFAB764B2934}' />
+    </worksheet>
+    <worksheet name='Ən gəlirli müəllif'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='14'>Ən gəlirli müəllif</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[author]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[author]' derivation='None' name='[none:author:nk]' pivot='key' type='nominal' />
+            <column datatype='real' name='[price]' role='measure' type='quantitative' />
+            <column-instance column='[price]' derivation='Sum' name='[sum:price:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]'>
+            <groupfilter count='1' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNTD([book_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:author:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='total' value='#ffb727' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#3460c7' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#f9e9e0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#3460c7' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run><![CDATA[<[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]> 
+<[federated.0pr14kq16svytt1fasmyc1adxt5p].[sum:price:qk]> ]]></run>
+                <run bold='false' fontname='Arial,sans-serif' fontsize='13'>$</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{7EF9A1F3-3FF3-41C3-BB64-C3DF1D70FAEE}' />
+    </worksheet>
+    <worksheet name='Ən məhsuldar il'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff'>Ən məhsuldar il</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='integer' name='[book_id]' role='measure' type='quantitative' />
+            <column-instance column='[book_id]' derivation='Count' name='[cnt:book_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[publish_year]' derivation='None' name='[none:publish_year:qk]' pivot='key' type='quantitative' />
+            <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' included-values='in-range'>
+            <min>2023</min>
+            <max>2023</max>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+            <format attr='color' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' value='#000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' value='#000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='total' value='#ffb727' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#ffb727' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='16' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#f9e9e0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#ffb727' />
+          </style-rule>
+          <style-rule element='axis-title'>
+            <format attr='color' field='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:book_id:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]</run>
+                <run>&gt;&#10;&lt;</run>
+                <run>[federated.0pr14kq16svytt1fasmyc1adxt5p].[cnt:book_id:qk]</run>
+                <run>&gt; kitab</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5D71365C-68AD-4E85-8775-6B0A7B7B6166}' />
+    </worksheet>
+    <worksheet name='Ən çox rəy alan kitab'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='14'>Ən çox rəy alan kitab</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+            <column datatype='string' name='[book_title]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;The Ballad of Songbirds and Snakes (A Hunger Games Novel) (The Hunger Games)&quot;' value='The Ballad of Songbirds and Snakes' />
+              </aliases>
+            </column>
+            <column-instance column='[review_id]' derivation='CountD' name='[ctd:review_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[book_title]' derivation='None' name='[none:book_title:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[review_id]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:book_title:nk]'>
+            <groupfilter count='1' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='COUNTD([review_id])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:book_title:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:book_title:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='total' value='#ffb727' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#5fbd37' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#f9e9e0' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#5fbd37' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:book_title:nk]' />
+              <text column='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:review_id:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'>Æ        </run>
+                <run><![CDATA[<[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:book_title:nk]>
+           <[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:review_id:qk]> rəy]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C6FFADFB-D064-4E57-B2E6-F4E3B7905F64}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#3460c7' fontname='Benton Sans Book'>Amazon Top 100 Best-Selling Books Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+        <column-instance column='[publish_year]' derivation='None' name='[none:publish_year:qk]' pivot='key' type='quantitative' />
+        <column datatype='integer' name='[publish_year]' role='dimension' type='quantitative' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='98120' id='51' param='horz' type-v2='layout-flow' w='99152' x='424' y='940'>
+          <zone h='98120' id='48' param='horz' type-v2='layout-flow' w='99152' x='424' y='940'>
+            <zone h='98120' id='44' param='vert' type-v2='layout-flow' w='99152' x='424' y='940'>
+              <zone h='5170' id='45' type-v2='title' w='99152' x='424' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+        </zone>
+        <zone h='17979' id='5' name='Ən məhsuldar il' w='14846' x='1147' y='9166'>
+          <zone-style>
+            <format attr='border-color' value='#499894' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='10' />
+          </zone-style>
+        </zone>
+        <zone h='17979' id='11' name='Ən çox rəy alan kitab' w='16053' x='17019' y='9518'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='solid' />
+            <format attr='border-width' value='1' />
+            <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='10' />
+          </zone-style>
+        </zone>
+        <zone h='18096' id='16' name='Ən gəlirli müəllif' w='16838' x='34218' y='9518'>
+          <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='10' />
+          </zone-style>
+        </zone>
+        <zone h='18331' id='17' name='Ümumi müəllif sayı' w='15510' x='52444' y='9283'>
+          <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='10' />
+          </zone-style>
+        </zone>
+        <zone h='28790' id='24' name='Top 5 müəllif' w='39989' x='1006' y='28672'>
+          <layout-cache fixed-size-h='233' minwidth='220' type-h='fixed' type-w='scalable' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='28672' id='28' name='Qiymət aralıqları üzrə bölgü' w='32348' x='41762' y='28790'>
+          <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='4700' id='31' leg-item-layout='horz' name='Qiymət aralıqları üzrə bölgü' pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0556369670369280:nk]' show-title='false' type-v2='color' w='35848' x='45323' y='54642' />
+        <zone h='28320' id='32' name='Reytinq Paylanması (rəylər)' w='23959' x='74834' y='28907'>
+          <layout-cache cell-count-w='1' minheight='151' non-cell-size-w='1' type-h='scalable' type-w='cell' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='7638' id='35' name='Reytinq Paylanması (rəylər)' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' show-domain='false' show-null-ctrls='false' type-v2='filter' w='27459' x='70187' y='14336'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#f0f7fa' />
+          </zone-style>
+        </zone>
+        <zone h='11281' id='36' leg-item-layout='vert' name='Reytinq Paylanması (rəylər)' pane-specification-id='1' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:reviewer_rating:ok]' show-title='false' type-v2='color' w='3440' x='93241' y='40541' />
+        <zone h='39365' id='46' name='Kitab sayları' w='39891' x='1086' y='58754'>
+          <layout-cache minheight='310' type-h='scalable' type-w='fixed' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='39365' id='49' name='Janr vs. Orta Qiymət vs. Reytinq (Top 8)' w='57031' x='41702' y='58637'>
+          <layout-cache minheight='213' minwidth='164' type-h='scalable' type-w='scalable' />
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='20212' id='52' name='Janr vs. Orta Qiymət vs. Reytinq (Top 8)' pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' show-title='false' type-v2='color' w='10199' x='47858' y='66863' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97714' id='3' param='vert' type-v2='layout-flow' w='95734' x='2133' y='1143' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{226A171A-08F2-4FEE-8750-79B98F490018}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#3460c7' fontname='Benton Sans Book'>Amazon Top 100 Best-Selling Books Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='dash-title'>
+          <format attr='background-color' value='#f0f7fa' />
+        </style-rule>
+      </style>
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='books+ (Multiple Connections)' name='federated.0pr14kq16svytt1fasmyc1adxt5p' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0pr14kq16svytt1fasmyc1adxt5p'>
+        <column datatype='string' name='[genre_name]' role='dimension' type='nominal' />
+        <column-instance column='[genre_name]' derivation='None' name='[none:genre_name:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='98120' id='22' param='horz' type-v2='layout-flow' w='99152' x='424' y='940'>
+          <zone h='98120' id='18' param='vert' type-v2='layout-flow' w='99152' x='424' y='940'>
+            <zone fixed-size='50' h='6815' id='19' is-fixed='true' type-v2='title' w='99152' x='424' y='940'>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='91305' id='10' param='horz' type-v2='layout-flow' w='99152' x='424' y='7755'>
+              <zone h='91305' id='5' param='vert' type-v2='layout-flow' w='99152' x='424' y='7755' />
+            </zone>
+          </zone>
+        </zone>
+        <zone h='37485' id='8' name='Publish Years' w='46186' x='583' y='8813'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='37603' id='14' name='Avg_rating' w='41896' x='47140' y='8696'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='51821' id='16' name='Prices according genres' w='46228' x='543' y='47121'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone fixed-size='697' h='90012' id='11' is-fixed='true' name='Publish Years' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' type-v2='filter' w='10139' x='89439' y='8813'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='51704' id='20' name='Review Months' w='41943' x='47194' y='47004'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='dotted' />
+            <format attr='border-width' value='1' />
+          </zone-style>
+        </zone>
+        <zone h='9988' id='24' name='Review Months' pane-specification-id='1' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0447243476037632:nk]' type-v2='color' w='8449' x='51961' y='54054' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='1' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CC20FB65-E636-4607-8978-CDACD7FF9516}' />
+    </dashboard>
+  </dashboards>
+  <windows show-side-pane='false' source-height='37'>
+    <window class='worksheet' name='Kitab sayları'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{290D548A-0DF9-44D8-A6FB-636EFDD56BFC}' />
+    </window>
+    <window class='worksheet' name='Publish Years'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AC3C5309-1171-4446-9848-3B02FC2A2FB6}' />
+    </window>
+    <window class='worksheet' name='Top 5 müəllif'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:author:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B66164EE-6A11-4D29-A421-0EB80AAD88BB}' />
+    </window>
+    <window class='worksheet' name='Ən məhsuldar il'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F9D54F2C-91D4-4C02-9CF1-4CB2BB758557}' />
+    </window>
+    <window class='worksheet' name='Ən çox rəy alan kitab'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{B72CD321-0C5B-4C61-AF60-C9A868586A55}' />
+    </window>
+    <window class='worksheet' name='Ən gəlirli müəllif'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{06960F77-1DD2-4E0B-AD7F-20D6B52477EA}' />
+    </window>
+    <window class='worksheet' name='Ümumi müəllif sayı'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{1744A61F-2706-4EBF-979F-73B9A3F53FB5}' />
+    </window>
+    <window class='worksheet' name='Janr vs. Orta Qiymət vs. Reytinq (Top 8)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[ctd:book_id:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C2550A4D-D506-4EB6-A3BB-0B77095FDC6B}' />
+    </window>
+    <window class='worksheet' name='Qiymət aralıqları üzrə bölgü'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0556369670369280:nk]' type='color' />
+            <card param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7A03FBB3-9E13-400E-B43F-2AAF10C14FF9}' />
+    </window>
+    <window class='worksheet' name='Reytinq Paylanması (rəylər)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:publish_year:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card pane-specification-id='1' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:reviewer_rating:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{D60E7DCA-5B14-465B-8BEB-00229AF0DCB7}' />
+    </window>
+    <window class='worksheet' name='Avg_rating'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[avg:avg_rating:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E866CB67-8027-476C-BE4E-486AC7AEB233}' />
+    </window>
+    <window class='worksheet' name='Prices according genres'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:genre_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8B511C84-BBE3-4298-A33D-6737ADC230A9}' />
+    </window>
+    <window class='worksheet' name='Review Months'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='2' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[:Measure Names]' type='color' />
+            <card pane-specification-id='1' param='[federated.0pr14kq16svytt1fasmyc1adxt5p].[none:Calculation_0447243476037632:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E867D34F-5D22-4A70-A741-79A9D3A656AC}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Janr vs. Orta Qiymət vs. Reytinq (Top 8)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Kitab sayları'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Qiymət aralıqları üzrə bölgü'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Reytinq Paylanması (rəylər)'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Top 5 müəllif' />
+        <viewpoint name='Ümumi müəllif sayı'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Ən gəlirli müəllif'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Ən məhsuldar il'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Ən çox rəy alan kitab'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='41' />
+      <simple-id uuid='{1B16EF8F-060E-4521-B1EA-C1E13EC1F884}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Avg_rating' />
+        <viewpoint name='Prices according genres'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Publish Years'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Review Months'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='6' />
+      <simple-id uuid='{AEED81B5-98FB-43D1-9018-D5705E6525A8}' />
+    </window>
+  </windows>
+</workbook>
